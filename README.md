@@ -1,2 +1,2 @@
 
-Implementation code for Structure-guided multi-view clustering
+Implementation code for Structure-guided deep multi-view clustering
